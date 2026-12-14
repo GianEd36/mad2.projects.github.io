@@ -184,12 +184,8 @@
         <a href="https://github.com/GianEd36" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-bold text-cinnaNavy bg-cinnaSkyLight/60 hover:bg-cinnaSkyLight transition-colors">
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          <span>GitHub</span>
+          <span>@GianEd36</span>
         </a>
-        <button id="openDeployBtn" type="button"
-                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-bold text-cinnaNavy bg-cinnaCream hover:bg-[#ebd0b0] shadow-cinnamon transition-all cursor-pointer">
-          <span>☁️ Deploy Guide</span>
-        </button>
       </div>
     </nav>
 
@@ -264,11 +260,11 @@
       </div>
 
       <h1 class="text-3xl sm:text-5xl font-extrabold text-cinnaNavy tracking-tight mb-3">
-        GianEd36's <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#4DA3EE] to-[#D4A373]">Cinnamoroll</span> Portfolio
+        GianEd36's <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#4DA3EE] to-[#D4A373]">MAD2</span> Cloud Portfolio
       </h1>
 
       <p class="max-w-2xl mx-auto text-cinnaNavyLight text-base sm:text-lg font-medium leading-relaxed mb-7">
-        Floating through code, interactive 3D worlds, and movie discovery apps! Explore my Midterm, Endterm, and Extra GitHub repositories right below.
+        Floating through Mobile Application Development 2 projects! Explore my Midterm, Endterm, and Extra & Completion GitHub repositories right below.
       </p>
 
       <!-- Filter Navigation Pills -->
@@ -283,11 +279,11 @@
         </button>
         <button type="button" data-filter="Endterm"
                 class="filter-pill px-5 py-2.5 rounded-full text-sm font-extrabold transition-all cursor-pointer bg-cinnaCloud text-cinnaNavyLight hover:bg-cinnaSkyLight/60 border border-cinnaSkyLight">
-          🧊 Endterm 3D
+          🧊 Endterm
         </button>
         <button type="button" data-filter="Extra"
                 class="filter-pill px-5 py-2.5 rounded-full text-sm font-extrabold transition-all cursor-pointer bg-cinnaCloud text-cinnaNavyLight hover:bg-cinnaSkyLight/60 border border-cinnaSkyLight">
-          🎬 Extra App
+          ✨ Extra
         </button>
       </div>
     </header>
@@ -301,12 +297,8 @@
 
     <!-- Footer -->
     <footer class="mt-14 text-center">
-      <div class="inline-flex flex-col sm:flex-row items-center gap-2 sm:gap-4 bg-white/80 backdrop-blur-md border-2 border-white rounded-3xl sm:rounded-full px-6 py-3.5 shadow-cloud text-sm font-bold text-cinnaNavyLight">
-        <span>Made with ☁️ & Cinnamon Swirls for <strong class="text-cinnaNavy">GianEd36</strong></span>
-        <span class="hidden sm:inline text-cinnaSky">•</span>
-        <button type="button" id="footerDeployTrigger" class="text-[#4DA3EE] hover:underline cursor-pointer">
-          Host this page on GitHub Pages →
-        </button>
+      <div class="inline-flex items-center gap-2 bg-white/80 backdrop-blur-md border-2 border-white rounded-full px-6 py-3.5 shadow-cloud text-sm font-bold text-cinnaNavyLight">
+        <span>Made with ☁️ & Cinnamon Swirls by <strong class="text-cinnaNavy">GianEd36</strong></span>
       </div>
     </footer>
   </div>
@@ -352,54 +344,6 @@
     </div>
   </div>
 
-  <!-- GitHub Pages Deployment Helper Modal -->
-  <div id="deployModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#3B4D6B]/40 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="deployModalTitle">
-    <div class="relative w-full max-w-xl bg-white border-4 border-cinnaCream rounded-[2rem] p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
-      <button id="closeDeployModal" type="button" aria-label="Close deployment guide"
-              class="absolute top-5 right-5 w-10 h-10 rounded-full bg-cinnaPink/60 hover:bg-cinnaPink text-cinnaNavy font-extrabold flex items-center justify-center transition-colors cursor-pointer">
-        ✕
-      </button>
-
-      <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-cinnaCream/70 text-cinnaNavy text-xs font-extrabold uppercase tracking-wider mb-3">
-        <span>☁️ Quick Setup Guide</span>
-      </div>
-      <h2 id="deployModalTitle" class="text-2xl font-extrabold text-cinnaNavy mb-2">
-        Publish to GianEd36.github.io
-      </h2>
-      <p class="text-sm text-cinnaNavyLight mb-5">
-        This entire portfolio is self-contained in a single <code class="bg-cinnaSkyLight/50 px-1.5 py-0.5 rounded font-bold text-cinnaNavy">index.html</code> file. Follow these 3 quick steps to make it live:
-      </p>
-
-      <ol class="space-y-4 text-sm text-cinnaNavy mb-6">
-        <li class="bg-cinnaCloud border-2 border-cinnaSkyLight rounded-2xl p-4">
-          <div class="font-extrabold text-base mb-1">1. Create your GitHub Pages repository</div>
-          <p class="text-cinnaNavyLight">On GitHub, create a new public repository named exactly <code class="bg-white px-2 py-0.5 rounded border border-cinnaSkyLight font-bold text-cinnaNavy">GianEd36.github.io</code>.</p>
-        </li>
-        <li class="bg-cinnaCloud border-2 border-cinnaSkyLight rounded-2xl p-4">
-          <div class="font-extrabold text-base mb-1">2. Upload this file as <code class="text-[#4DA3EE]">index.html</code></div>
-          <p class="text-cinnaNavyLight">Save this page's HTML code as <code class="font-bold">index.html</code> and push it to the <code class="font-bold">main</code> branch:</p>
-          <pre class="mt-2 bg-white p-3 rounded-xl border border-cinnaSkyLight/80 text-xs font-mono overflow-x-auto text-cinnaNavy">git init
-git add index.html
-git commit -m "Add Cinnamoroll portfolio"
-git branch -M main
-git remote add origin https://github.com/GianEd36/GianEd36.github.io.git
-git push -u origin main</pre>
-        </li>
-        <li class="bg-cinnaCloud border-2 border-cinnaSkyLight rounded-2xl p-4">
-          <div class="font-extrabold text-base mb-1">3. Visit your live site!</div>
-          <p class="text-cinnaNavyLight">Within 1–2 minutes, GitHub Pages will automatically build and serve your site at <strong class="text-cinnaNavy">https://gianed36.github.io</strong> ✨</p>
-        </li>
-      </ol>
-
-      <div class="flex justify-end">
-        <button id="doneDeployBtn" type="button"
-                class="px-6 py-2.5 rounded-full bg-cinnaSky hover:bg-[#93CEFF] text-cinnaNavy font-extrabold shadow-pill transition-all cursor-pointer">
-          Got it! 🐾
-        </button>
-      </div>
-    </div>
-  </div>
-
   <!-- Cute Toast Notification -->
   <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
     <div class="flex items-center gap-2.5 bg-cinnaNavy text-white px-5 py-3 rounded-full shadow-xl border-2 border-cinnaSky text-sm font-bold">
@@ -419,10 +363,11 @@ git push -u origin main</pre>
         badgeBg: 'bg-cinnaPink/70 text-cinnaNavy',
         accentGradient: 'from-[#FFD6E0] via-[#CBE8FF] to-[#A7D8FF]',
         title: 'Midterm Project',
-        repoName: 'artamayo/midterm-project-GianEd36',
-        url: 'https://github.com/artamayo/midterm-project-GianEd36',
-        description: 'Core midterm coursework repository demonstrating foundational software engineering concepts, structured application logic, and clean repository organization.',
-        tags: ['Midterm Milestone', 'Coursework', 'Git & GitHub'],
+        repoName: 'GianEd36/mad2_midterm_re_push',
+        url: 'https://github.com/GianEd36/mad2_midterm_re_push',
+        cloneUrl: 'https://github.com/GianEd36/mad2_midterm_re_push.git',
+        description: 'Mobile Application Development 2 Midterm Project repository featuring foundational app architecture, layouts, and interactive features.',
+        tags: ['MAD2', 'Midterm', 'Mobile App'],
         illustration: `
           <svg viewBox="0 0 120 70" class="w-24 h-14 mx-auto">
             <path d="M28 56 H92 C103 56 111 48 111 38 C111 29 104 21 95 20 C91 10 81 4 70 4 C61 4 53 9 49 17 C45 15 41 14 37 14 C26 14 17 22 16 33 C8 35 3 41 3 49 C3 53 14 56 28 56 Z" fill="#E6F4FF" stroke="#8CC5F8" stroke-width="2.5"/>
@@ -438,11 +383,12 @@ git push -u origin main</pre>
         badgeIcon: '🧊',
         badgeBg: 'bg-cinnaSkyLight text-cinnaNavy',
         accentGradient: 'from-[#A7D8FF] via-[#CBE8FF] to-[#F3D5B5]',
-        title: 'Final 3D Project',
-        repoName: 'artamayo/final-project-3d-GianEd36',
-        url: 'https://github.com/artamayo/final-project-3d-GianEd36',
-        description: 'Culminating endterm 3D interactive graphics project featuring spatial rendering, dynamic camera controls, and creative visual geometry.',
-        tags: ['Endterm Capstone', '3D Graphics', 'Interactive'],
+        title: 'Endterm Project',
+        repoName: 'GianEd36/mad2_endterm_re_push',
+        url: 'https://github.com/GianEd36/mad2_endterm_re_push',
+        cloneUrl: 'https://github.com/GianEd36/mad2_endterm_re_push.git',
+        description: 'Mobile Application Development 2 Endterm Project repository showcasing advanced mobile functionality, polished UI flows, and full implementation.',
+        tags: ['MAD2', 'Endterm', 'Capstone'],
         illustration: `
           <svg viewBox="0 0 120 70" class="w-24 h-14 mx-auto">
             <polygon points="60,8 92,24 92,52 60,66 28,52 28,24" fill="#E6F4FF" stroke="#4DA3EE" stroke-width="2.5" stroke-linejoin="round"/>
@@ -457,22 +403,21 @@ git push -u origin main</pre>
       {
         id: 'extra',
         category: 'Extra',
-        badgeIcon: '🎬',
+        badgeIcon: '✨',
         badgeBg: 'bg-cinnaCream text-cinnaNavy',
         accentGradient: 'from-[#F3D5B5] via-[#FFD6E0] to-[#CBE8FF]',
-        title: 'Movie Discovery App',
-        repoName: 'GianEd36/movie_discovery_app',
-        url: 'https://github.com/GianEd36/movie_discovery_app',
-        description: 'A personal extra project designed for browsing, searching, and discovering trending films, ratings, and movie details in a sleek user interface.',
-        tags: ['Personal Project', 'Movie Discovery', 'UI / API'],
+        title: 'Extra / Completion Project',
+        repoName: 'GianEd36/mad2_completion_re_push',
+        url: 'https://github.com/GianEd36/mad2_completion_re_push',
+        cloneUrl: 'https://github.com/GianEd36/mad2_completion_re_push.git',
+        description: 'Mobile Application Development 2 Extra & Completion repository featuring supplemental app builds, refinements, and completed coursework deliverables.',
+        tags: ['MAD2', 'Extra', 'Completion'],
         illustration: `
           <svg viewBox="0 0 120 70" class="w-24 h-14 mx-auto">
-            <rect x="26" y="16" width="68" height="44" rx="10" fill="#FFF8F0" stroke="#D4A373" stroke-width="2.5"/>
-            <path d="M26 26 H94" stroke="#D4A373" stroke-width="2.5"/>
-            <line x1="40" y1="16" x2="34" y2="26" stroke="#D4A373" stroke-width="2.5"/>
-            <line x1="58" y1="16" x2="52" y2="26" stroke="#D4A373" stroke-width="2.5"/>
-            <line x1="76" y1="16" x2="70" y2="26" stroke="#D4A373" stroke-width="2.5"/>
-            <polygon points="55,34 71,43 55,52" fill="#A7D8FF" stroke="#3B4D6B" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="38" y="10" width="44" height="52" rx="10" fill="#FFF8F0" stroke="#D4A373" stroke-width="2.5"/>
+            <line x1="54" y1="16" x2="66" y2="16" stroke="#D4A373" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="60" cy="54" r="2.5" fill="#D4A373"/>
+            <path d="M60 25 L62.5 32.5 L70 35 L62.5 37.5 L60 45 L57.5 37.5 L50 35 L57.5 32.5 Z" fill="#A7D8FF" stroke="#3B4D6B" stroke-width="1.6" stroke-linejoin="round"/>
           </svg>
         `
       }
@@ -618,7 +563,7 @@ git push -u origin main</pre>
       document.getElementById('modalTitle').textContent = repo.title;
       document.getElementById('modalOwner').textContent = repo.repoName;
       document.getElementById('modalDesc').textContent = repo.description;
-      document.getElementById('modalCloneCmd').textContent = `git clone ${repo.url}.git`;
+      document.getElementById('modalCloneCmd').textContent = `git clone ${repo.cloneUrl}`;
       document.getElementById('modalGithubLink').href = repo.url;
 
       document.getElementById('modalTags').innerHTML = repo.tags.map(tag => `
@@ -631,19 +576,6 @@ git push -u origin main</pre>
 
     function closeRepoModal() {
       const modal = document.getElementById('repoModal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    // Deploy Modal Controls
-    function openDeployModal() {
-      const modal = document.getElementById('deployModal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-
-    function closeDeployModal() {
-      const modal = document.getElementById('deployModal');
       modal.classList.add('hidden');
       modal.classList.remove('flex');
     }
@@ -676,7 +608,7 @@ git push -u origin main</pre>
 
       document.getElementById('modalCopyCloneBtn').addEventListener('click', () => {
         if (!activeRepo) return;
-        copyTextToClipboard(`git clone ${activeRepo.url}.git`, 'Copied git clone command! 🐾');
+        copyTextToClipboard(`git clone ${activeRepo.cloneUrl}`, 'Copied git clone command! 🐾');
       });
 
       document.getElementById('modalCopyUrlBtn').addEventListener('click', () => {
@@ -684,20 +616,10 @@ git push -u origin main</pre>
         copyTextToClipboard(activeRepo.url, 'Copied repository link! ☁️');
       });
 
-      // Deploy modal buttons
-      document.getElementById('openDeployBtn').addEventListener('click', openDeployModal);
-      document.getElementById('footerDeployTrigger').addEventListener('click', openDeployModal);
-      document.getElementById('closeDeployModal').addEventListener('click', closeDeployModal);
-      document.getElementById('doneDeployBtn').addEventListener('click', closeDeployModal);
-      document.getElementById('deployModal').addEventListener('click', (e) => {
-        if (e.target.id === 'deployModal') closeDeployModal();
-      });
-
-      // Escape key closes open modals
+      // Escape key closes open modal
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
           closeRepoModal();
-          closeDeployModal();
         }
       });
     });
